@@ -1,3 +1,7 @@
+/*English: Create a class UserDetailsV2 with name, dob, age and address. 
+Use a constructor (with the this keyword) to initialize the values and a display() method to print them. 
+Take the input from the user in main() and create the object*/
+
 package ScannerClass;
 
 import java.util.Scanner;
