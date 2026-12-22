@@ -1,3 +1,6 @@
+/*Write a Java program that takes the user's full name, date of birth, age and address using Scanner, and displays them.*/
+
+
 package ScannerClass;
 import java.util.Scanner;
 
